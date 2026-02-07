@@ -1,0 +1,3 @@
+ipykernel
+# The rest of the libraries (pandas, matplotlib, etc.) will be installed
+# via !pip install commands within the notebooks to maintain the Colab-like experience.

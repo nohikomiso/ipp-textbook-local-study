@@ -1,0 +1,26 @@
+# Python 学習用の標準的な .gitignore
+
+# 仮想環境
+.venv/
+venv/
+ENV/
+
+# Python コンパイル済みファイル
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook 関連
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# IDE 関連
+.vscode/
+.idea/
+.DS_Store
+
+# 先生モード設定後の実ファイル（テンプレートは .agent/ にあるため）
+GEMINI.md
+.cursorrules
+.cursor/rules/teacher.md
+.github/copilot-instructions.md
