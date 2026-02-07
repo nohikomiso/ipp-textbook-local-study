@@ -30,9 +30,16 @@
 
 ## クイックスタート
 
+### 1. リポジトリのクローン
+```bash
+git clone https://github.com/nohikomiso/ipp-textbook-local-study.git
+cd ipp-textbook-local-study
+```
+
+### 2. 環境構築
 お使いのOSに合わせて環境を構築してください。
 
-### Windows (Command Prompt / PowerShell)
+#### Windows (Command Prompt / PowerShell)
 1. 仮想環境の作成と有効化:
    ```cmd
    python -m venv .venv
